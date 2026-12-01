@@ -57,3 +57,28 @@
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=100&section=footer" width="100%" />
+
+
+<div align="center">
+  <!-- Glitch / Spider-Verse Header -->
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,20&height=160&section=header&text=EARTH-616%20//%20THOMAZMTW&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=42&desc=SPIDER-TECH%20TERMINAL%20%E2%80%A2%20PYTHON%20%26%20CLOUD%20ARCHITECT&descAlignY=68&descSize=15" width="100%" />
+</div>
+
+<!-- Spider & Web Centerpiece -->
+<div align="center">
+
+```text
+          ╲     │     ╱
+        ╲   ╲   │   ╱   ╱
+      ╲   ╲   ╲ │ ╱   ╱   ╱
+    ───────┼────┼────┼───────
+      ╱   ╱   ╱ │ ╲   ╲   ╲
+        ╱   ╱   │   ╲   ╲
+          ╱     │     ╲
+                │
+                │
+                │
+              (o_o)
+             /|___|\
+              /   \
+   [ SYSTEM ONLINE: @thomazmtw ]
